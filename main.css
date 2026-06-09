@@ -42,6 +42,7 @@ a {
   --footer-para-font-size: 16px;
   --reservation_page_head_font_size: 54px;
   --reservation_page_subhead_font_size : 24px;
+  --testimonial-quote-font-size: 22px;
 }
 
 @media (max-width: 768px) {
@@ -58,15 +59,15 @@ a {
     --navbar-width: 768px;
     --featured-section-padding-top-bottom: 80px;
     --featured-section-padding-left-right: 20px;
-    --featured-title-font-size: 48px;
-    --featured-sub-title-font-size: 22x;
+    --featured-title-font-size: 38px;
+    --featured-sub-title-font-size: 20px;
     --card-img-height: 256px;
     --card-head-font-size: 23px;
     --card-para-font-size: 16px;
     --card-prize-font-size: 24px;
     --about-para-font-size: 20px;
     --footer-padding: 50px;
-    --footer-head-font-size: 20px;
+    --footer-head-font-size: 28px;
     --footer-para-font-size: 16px;
     --reservation_page_head_font_size : 40px;
     --reservation_page_subhead_font_size : 20px;
@@ -182,13 +183,13 @@ footer{
 }
 
 .footer_head {
-  font-size: var(--footer-head-font-size);
+  font-size: var(--footer-head-font-size) !important;
 }
 
 .footer_para {
   width: 100%;
   text-align: center;
-  font-size: var(--footer-para-font-size);
+  font-size: var(--footer-para-font-size) !important;
 }
 
 .social_navigation {
@@ -248,6 +249,24 @@ footer{
 #menu_head{
   font-size: 40px !important;
 }
+#testimonials {
+    padding:  10px; 
+}
+  #testimonials_title {
+    font-size: 38px !important; 
+    margin-bottom: 50px;
+  }
+
+  #testimonials_container {
+    flex-direction: column; 
+    gap: 20px;
+  }
+
+  .testimonial_card {
+    border-radius: 24px; 
+    margin-bottom: 0; 
+    padding: 25px;
+  }
 }
 
 /* NAVBAR SECTION STARTS */
@@ -299,7 +318,7 @@ nav {
   align-items: center;
   gap: 15px;
   color: #ead8c0;
-  font-size: 24px;
+  font-size: 22px;
 }
 
 .navigations_container {
@@ -629,6 +648,56 @@ nav {
 }
 
 /* ABOUT SECTION END  */
+
+/* TESTIMONIALS SECTION START  */
+
+#testimonials {
+  background-color: #1a1410;
+  padding: 80px;
+}
+
+#testimonials_container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  gap:30px;
+}
+
+#testimonials_title {
+  font-size: 48px;
+  color: #e7d8c5;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.testimonial_card {
+  background-color: #312016;
+  padding: 30px;
+  border-radius: 35px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+}
+
+.testimonial_quote {
+  font-style: italic;
+  color:#e7d8c5b0;
+  font-size: var(--testimonial-quote-font-size);
+}
+
+.testimonial_author {
+  font-weight: bold;
+  margin-top: 20px;
+  color:#e9dfd3b0;
+}
+.testimonial_stars{
+  margin-top: 10px;
+  color: #ff8c00;
+  font-size: 24px;
+}
+
+/* TESTIMONIALS SECTION END  */
 
 /* FOOTER SECTION START  */
 
