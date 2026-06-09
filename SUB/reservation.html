@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="main.css">
+
+</head>
+
+<body>
+
+    <section class="reservation_page_container">
+        <h1 id="reservation_head">Reserve a Table</h1>
+        <p id="reservation_para">Secure your spot in our cozy haven</p>
+        <div id="reservation_form_container">
+            <form action="" id="reservation_form">
+                <div id="fullname" class="fields">
+                    <label for="">Full Name</label>
+                    <input type="text" id="fullname">
+                </div>
+                <div id="EmailAddress" class="fields">
+                    <label for="">Email Address</label>
+                    <input type="email" id="emailaddress">
+                </div>
+                <div id="phonenumber" class="fields">
+                    <label for="">Phone Number</label>
+                    <input type="tel" pattern="[0-9]{10}" id="phonenumber">
+                </div>
+                <div id="dateandtime" class="fields">
+                    <div id="date">
+                        <label for="">Date</label>
+                        <input type="date" id="date_input">
+                    </div>
+                    <div id="time">
+                        <label for="">Time</label>
+                        <input type="time" id="time_input">
+                    </div>
+                </div>
+                <div id="noofguests" class="fields">
+                    <label for="">No of Guests</label>
+                    <select name="" id="">
+                        <option value="1">1 Guests</option>
+                        <option value="2" selected>2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5 Guests</option>
+                        <option value="6">6 Guests</option>
+                        <option value="7+">7+ Guests</option>
+                    </select>
+                </div>
+                <button id="confirmreservation">Confirm Reservation</button>
+            </form>
+        </div>
+    </section>
+
+</body>
+
+</html>
