@@ -3,22 +3,22 @@
 cart = [{
     "Name": "Classic Expresso",
     "image": "assets/images/Premium Espresso.jpg",
-    "price": "3.50$"
-    , "Qty": 1
+    "price": "₹120",
+    "Qty": 1
 }, {
     "Name": "Premium Expresso",
     "image": "assets/images/Premium Espresso.jpg",
-    "price": "4.00$",
+    "price": "₹150",
     "Qty": 2
 }, {
     "Name": "Flat White",
     "image": "assets/images/Premium Espresso.jpg",
-    "price": "4.75$",
+    "price": "₹200",
     "Qty": 1
 }, {
     "Name": "Americano",
     "image": "assets/images/Premium Espresso.jpg",
-    "price": "3.75$",
+    "price": "₹130",
     "Qty": 1
 }]
 
